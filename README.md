@@ -13,8 +13,9 @@ This project recreates the classic Tic-Tac-Toe game using only front-end web tec
 
 Experience the game directly in your browser without any installation.
 
-🔗 **Play Now:**  
-https://vishruth09.github.io/rock-paper-scissors-game/
+🔗 **Play Now:**  https://vishruth09.github.io/rock-paper-scissors-game/
+
+---
 
 ## ✨ Features
 
